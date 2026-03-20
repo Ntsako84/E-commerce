@@ -85,3 +85,14 @@
     font-size: 18px;
     transition: background-color 0.3s ease;
 }
+
+.shop-now-btn1{
+    padding: 10px 20px;
+    background-color: #ffcb9a;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
